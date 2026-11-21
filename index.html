@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Johnny.dev: portfólio de desenvolvimento web com foco em sites de apresentação para pequenos negócios.">
+  <title>Johnny.dev — Sites para pequenos negócios</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="header wrapper">
+      <a class="logo" href="#inicio" aria-label="Johnny.dev — início">Johnny<span>.dev</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navegacao" hidden>Menu</button>
+      <nav id="navegacao" aria-label="Principal">
+        <a href="#inicio">Início</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#sobre">Sobre mim</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="header-contact" href="#contato">Vamos conversar <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="titulo">
+      <div class="hero-inner wrapper">
+        <div class="hero-copy">
+          <p class="eyebrow">Sites para pequenos negócios</p>
+          <h1 id="titulo"><span class="greeting">Olá, eu sou</span> <span class="hero-name">Johnny.</span></h1>
+          <p class="hero-intro">Sites para apresentar seu negócio e facilitar o contato com seus clientes.</p>
+          <p class="hero-description">Seu site pode reunir fotos, produtos, serviços, horários e um botão de WhatsApp para pedidos de orçamento.</p>
+          <div class="actions">
+            <a class="button" href="#projetos">Conhecer projetos <span aria-hidden="true">↘</span></a>
+            <a class="button secondary" href="#contato">Vamos conversar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrapper" id="projetos" aria-labelledby="titulo-projetos">
+      <h2 id="titulo-projetos">Projetos<span class="accent">.</span></h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-art portfolio-art" aria-hidden="true">
+            <span>J<span class="accent">.</span></span>
+          </div>
+          <div class="card-content">
+            <p class="status">Em desenvolvimento</p>
+            <h3>Portfólio pessoal</h3>
+            <p>Site de apresentação com layout responsivo, seção de projetos e contato direto pelo WhatsApp.</p>
+            <ul class="tags" aria-label="Tecnologias utilizadas">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li>
+            </ul>
+            <a class="text-link" href="#inicio">Explorar esta página <span aria-hidden="true">↑</span></a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-art barber-art" aria-hidden="true">
+            <span>Barbearia<br>do Bairro</span>
+          </div>
+          <div class="card-content">
+            <p class="status">Demo interativa</p>
+            <h3>Barbearia fictícia</h3>
+            <p>Projeto de estudo para apresentar serviços, horários e formas de contato de uma barbearia.</p>
+            <details class="demo">
+              <summary>Experimentar a demo</summary>
+              <div class="demo-window">
+                <div class="editor-bar">
+                  <span aria-hidden="true">● ● ●</span>
+                  <span>barbearia.html</span>
+                </div>
+                <div class="demo-content">
+                  <h4>Barbearia do Bairro</h4>
+                  <p>Corte masculino, barba e acabamento.</p>
+                  <details class="demo-hours">
+                    <summary>Ver horários</summary>
+                    <dl>
+                      <dt>Terça a sexta</dt><dd>9h às 19h</dd>
+                      <dt>Sábado</dt><dd>9h às 16h</dd>
+                      <dt>Domingo e segunda</dt><dd>Fechado</dd>
+                    </dl>
+                  </details>
+                </div>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-art finance-art" aria-hidden="true">
+            <span>Saldo <strong>R$ —</strong></span>
+            <div class="bars"><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="card-content">
+            <p class="status planned">Planejado</p>
+            <h3>Controle financeiro</h3>
+            <p>Aplicativo planejado para registrar receitas e despesas e acompanhar o saldo em um só lugar.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="profile wrapper">
+      <section class="profile-about" id="sobre" aria-labelledby="titulo-sobre">
+        <h2 id="titulo-sobre">Sobre mim<span class="accent">.</span></h2>
+        <p>Sou o Johnny e estou retomando a programação para construir uma nova etapa no desenvolvimento web.</p>
+        <p>Estudei TI e segurança de redes por volta de 2010. Agora, volto ao código aprendendo na prática: construindo páginas, entendendo cada escolha e melhorando a cada versão.</p>
+        <p>Quero ajudar pequenos negócios a apresentar seus serviços na internet e facilitar o contato com seus clientes.</p>
+      </section>
+
+      <section id="habilidades" aria-labelledby="titulo-habilidades">
+        <h2 id="titulo-habilidades">Habilidades<span class="accent">.</span></h2>
+        <ul class="skills">
+          <li><strong>HTML</strong><span>Estrutura e conteúdo</span></li>
+          <li><strong>CSS</strong><span>Visual e responsividade</span></li>
+          <li><strong>JavaScript</strong><span>Interações na página</span></li>
+          <li><strong>Git</strong><span>Histórico de versões do projeto</span></li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="contact" id="contato" aria-labelledby="titulo-contato">
+      <div class="contact-inner wrapper">
+        <div>
+          <h2 id="titulo-contato">Toda ideia começa com uma conversa<span class="accent">.</span></h2>
+          <p>Me conta pelo WhatsApp o que teu negócio faz e o que tu gostaria de mostrar no site. A partir daí, podemos conversar sobre um orçamento.</p>
+        </div>
+        <a class="button" href="https://wa.me/5541999246353" target="_blank" rel="noopener noreferrer">
+          Conversar pelo WhatsApp <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrapper footer">
+    <a class="logo" href="#inicio">Johnny<span>.dev</span></a>
+    <p>© <span id="ano">2026</span> Johnny.</p>
+    <a class="text-link" href="#inicio">Voltar ao topo ↑</a>
+  </footer>
+</body>
+</html>
