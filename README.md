@@ -3,6 +3,8 @@
 Portfólio pessoal de Johnny, com foco em desenvolvimento
 de sites de apresentação para pequenos negócios.
 
+[Acessar o portfólio](https://johnnycamara-dev.github.io/johnny-dev/)
+
 ## Funcionalidades
 
 - Layout responsivo.
@@ -26,7 +28,7 @@ Não é necessário instalar dependências.
 
 ## Projetos apresentados
 
-- Portfólio pessoal em desenvolvimento.
+- Portfólio pessoal publicado.
 - Barbearia fictícia com uma demonstração de horários.
 - Controle financeiro planejado.
 
