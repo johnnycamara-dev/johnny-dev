@@ -1,11 +1,11 @@
-// O HTML já funciona sem JavaScript. Aqui acrescentamos o menu recolhível.
+// Enhance the navigation on small screens.
 const menuButton = document.querySelector('.menu-toggle');
-const navigation = document.querySelector('#navegacao');
+const navigation = document.querySelector('#navigation');
 const mobileScreen = window.matchMedia('(max-width: 760px)');
 
 function setMenu(open) {
   menuButton.setAttribute('aria-expanded', String(open));
-  menuButton.textContent = open ? 'Fechar menu' : 'Menu';
+  menuButton.textContent = open ? 'Close menu' : 'Menu';
   navigation.dataset.collapsed = String(!open);
 }
 
@@ -31,4 +31,4 @@ document.addEventListener('keydown', (event) => {
 
 mobileScreen.addEventListener('change', updateMenuLayout);
 updateMenuLayout();
-document.querySelector('#ano').textContent = new Date().getFullYear();
+document.querySelector('#year').textContent = new Date().getFullYear();

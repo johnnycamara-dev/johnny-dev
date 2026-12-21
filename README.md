@@ -1,42 +1,17 @@
 # Johnny.dev
 
-Portfólio pessoal de Johnny, com foco em desenvolvimento
-de sites de apresentação para pequenos negócios.
+[Visit the portfolio](https://johnnycamara-dev.github.io/johnny-dev/)
 
-[Acessar o portfólio](https://johnnycamara-dev.github.io/johnny-dev/)
+An English-language portfolio for Johnny Camara. It presents current projects, source links, a planned budget tracker and a barbershop demo.
 
-## Funcionalidades
+## Run locally
 
-- Layout responsivo.
-- Navegação entre as seções da página.
-- Menu recolhível em telas pequenas.
-- Demonstração interativa de uma barbearia fictícia.
-- Contato pelo WhatsApp.
+Open `index.html` in a browser with the CSS, JavaScript, favicon and assets in their original locations. No build step or dependencies are required.
 
-## Tecnologias
+## Check the interface
 
-- HTML para estrutura e conteúdo.
-- CSS para aparência, responsividade e animações.
-- JavaScript para o menu e o ano do rodapé.
+- At 760 CSS pixels or below, open the menu and press Escape to close it.
+- Open the barbershop demo and toggle the opening hours with the keyboard.
+- Disable JavaScript and check that the navigation and demo remain accessible.
 
-## Como abrir
-
-Baixe o projeto e abra o arquivo index.html no navegador.
-Mantenha styles.css, script.js e a pasta assets junto dele.
-
-Não é necessário instalar dependências.
-
-## Projetos apresentados
-
-- Portfólio pessoal publicado.
-- Barbearia fictícia com uma demonstração de horários.
-- Controle financeiro planejado.
-
-## Verificação
-
-Conferido no Microsoft Edge em janela ampla e na simulação
-de 390 × 844 pixels. A demo foi testada com teclado.
-
-## Imagem
-
-O fundo do quarto de desenvolvimento foi gerado com IA.
+The workspace illustration in `assets/quarto-dev.png` was generated with AI.
