@@ -4,6 +4,10 @@
 
 An English-language portfolio for Johnny Camara. It presents current projects, source links, a planned budget tracker and a barbershop demo.
 
+## QA case studies
+
+- [Location selector under Firefox tracking protection — Vivo](qa/vivo-location-selector/README.md): independent functional QA investigation, reproduction steps, test results and debugger findings.
+
 ## Run locally
 
 Open `index.html` in a browser with the CSS, JavaScript, favicon and assets in their original locations. No build step or dependencies are required.
